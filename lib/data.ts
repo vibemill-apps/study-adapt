@@ -21,3 +21,4 @@ export const suggestedPrompts = [
 
 export const botAvatar = '🧠';
 export const botName = 'StudyBuddy';
+// fix later
